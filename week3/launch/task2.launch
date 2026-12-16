@@ -1,0 +1,5 @@
+<launch>
+  <node pkg="turtlesim" type="turtlesim_node" name="turtlesim" output="screen"/>
+  <node pkg="beginner_tutorials" type="pose_to_tf.py" name="pose_to_tf" output="screen"/>
+  <include file="$(find beginner_tutorials)/launch/static_tf.launch"/>
+</launch>
