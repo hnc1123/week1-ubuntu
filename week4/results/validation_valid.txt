@@ -1,0 +1,25 @@
+﻿[PASS] site.yaml 可由 yaml.safe_load 读取
+[PASS] site 顶层是映射  (dict)
+[PASS] map_id 为非空字符串  ('map_A')
+[PASS] bounds 是映射
+[PASS] bounds 含 xmin/xmax/ymin/ymax  (['xmax', 'xmin', 'ymax', 'ymin'])
+[PASS] bounds 的四个值均为有限数值
+[PASS] xmin < xmax  (0.0 < 10.0)
+[PASS] ymin < ymax  (0.0 < 6.0)
+[PASS] device 是映射
+[PASS] device 含 x、y  (['x', 'y'])
+[PASS] device 坐标为有限数值
+[PASS] waypoints.yaml 可由 yaml.safe_load 读取
+[PASS] waypoints 顶层是映射
+[PASS] frame 为 map  ('map')
+[PASS] points 是列表  (list)
+[PASS] 单点列表（len == 1）  (len=1)
+[PASS] 点位是映射
+[PASS] 点位含必填字段 name/x/y/yaw  (['name', 'x', 'y', 'yaw'])
+[PASS] name 非空  ('P1')
+[PASS] x/y/yaw 均为有限数值
+[PASS] 点位在停车区闭区间内  ((2.0, 2.0) in x[0.0, 10.0] y[0.0, 6.0])
+[PASS] 设备在停车区闭区间内
+[PASS] 目录名与 map_id 一致  (map_A == map_A)
+
+结果：23/23 项通过

@@ -1,0 +1,7 @@
+﻿goal name=P1 frame_id=map
+position=(2.0, 2.0, 0.0) 文件中的点位置=(2.0, 2.0)
+quaternion=(0.0, 0.0, 0.7071067811865476, 0.7071067811865476)  模长=1.000000
+读回 2*atan2(z,w) = 90.0000°
+依据 site.device 的期望 yaw = 30.9638°
+角差（折算到 -180..180）= +59.0362°  容差=0.5°  判定=FAIL
+written: D:\新建文件夹\Week4\results\task3_wrong_yaw_compare.png
